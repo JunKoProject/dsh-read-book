@@ -4,7 +4,7 @@
   "private": true,
   "description": "DSH 插件：从一个窗口里同时翻四家免费图书馆（Project Gutenberg / 国家哲学社会科学文献中心 / 书格 / 中国哲学书电子化计划），搜到的直接给下载地址，不给的给人工链接。",
   "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "book", "library", "gutenberg", "shuge", "ncpssd"],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "main": "index.js",
   "exports": {
@@ -18,7 +18,8 @@
     "lib",
     "locale/*.json",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "engines": {
     "dsh": ">=0.1.7-rc.1",
